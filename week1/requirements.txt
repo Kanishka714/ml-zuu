@@ -1,0 +1,7 @@
+numpy #for numerical python operations
+pandas #for data manipulation and analysis
+scikit-learn #for machine learning algorithms and utilities
+openai #for EDA process
+groq #for graph database interactions
+seaborn #for data visualization
+dotenv
