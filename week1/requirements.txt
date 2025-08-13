@@ -5,3 +5,5 @@ openai #for EDA process
 groq #for graph database interactions
 seaborn #for data visualization
 dotenv
+matplotlib
+
